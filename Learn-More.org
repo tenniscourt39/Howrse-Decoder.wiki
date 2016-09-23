@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="description" content="Tutorials">
+<meta name="keywords" content="Howrse,CSS,HTML,JavaScript">
+<meta name="author" content="Howrse Genie">
+<title>Learn More</title>
+    <link rel="stylesheet" href="STYLE_Decoder.css">
+<body>
+
+<h1>The Howrse Decoder</h1>
+
+<nav class="navbar">
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Home.html">Home</a>
+    <a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/CHILD_Home.html">About</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Language.html">Language</a>
+<a id="active" href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Learn%20More.html">Learn More</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Accounts.html">Accounts</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Contact.html">Contact</a>
+   </nav>
+<br>
+<br>
+<br>
+<div>
+<h3>Learn More</h3>
+
+<p>Here we teach you how to access images on Howrse that you can't simply take off the webpage for personal use. The first example is this background image. This wasn't an easy task getting to it as it required a lot of patience and knowledge of the CSS coding to find it. For more informaton on how to get this image or if you want to simply download it from our page click here.</p><style> div {
+        background-color: ghostwhite;
+        }</style>
+    </div>
+    </body>
+</html>
