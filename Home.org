@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+<meta name="description" content="Decoding Howrse">
+<meta name="keywords" content="Howrse,CSS,HTML,JavaScript">
+<meta name="author" content="Howrse Genie">
+<title>The Howrse Decoder</title>
+    <link rel="stylesheet" href="STYLE_Decoder.css">
+<body>
+    
+<h1>The Howrse Decoder</h1>
+    
+<nav class="navbar">
+<a id="active"href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Home.html">Home</a>
+    <a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/CHILD_Home.html">About</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Language.html">Language</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Learn%20More.html">Learn More</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Accounts.html">Accounts</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Contact.html">Contact</a>
+   </nav>
+    <br>
+    <br>
+    <br>
+    <div>
+<h3 class=".div">News</h3>
+<p>Sorry, nothing new today! Try tomorrow</i></p>
+
+<h3>Featured</h3>
+<p>Nothing's featured this month</p>
+
+    <aside><h3 class="events">Upcoming Events</h3>
+
+<p>There are no upcoming events</p><img src="C:/Users/noelle/Downloads/fs-nr_v1828806360.png" alt="Horse" draggable="false" style="width:300px;height:300px;;"></aside><style> div {
+        background-color: ghostwhite;
+        }</style>
+</body>
+</html>
