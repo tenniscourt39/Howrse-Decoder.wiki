@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="description" content="Decoding Howrse">
+<meta name="keywords" content="Howrse,Contact Us, Email">
+<meta name="author" content="Howrse Genie">
+<title>Contact</title>
+    <link rel="stylesheet" href="STYLE_Decoder.css">
+<body>
+
+<h1>The Howrse Decoder</h1>
+
+<nav class="navbar">
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Home.html">Home</a>
+    <a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/CHILD_Home.html">About</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Language.html">Language</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Learn%20More.html">Learn More</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Accounts.html">Accounts</a>
+<a id="active"href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Contact.html">Contact</a>
+   </nav>
+<br>
+<br>
+<br>
+    <div class="contact">
+<h3>Email</h3>
+    <p>howrsegenie@gmail.com</p>
+<button><a href="https://www.howrse.com/">Play Now></a></button>
+
+<aside class="personal"><h3>Howrse Account</h3>
+    <p>Starburst Fantasy</p>
+    <img src="C:/Users/noelle/Downloads/2b5cvp.png" alt="Tarpan" draggable="false" style="width:300px;height:300px;"></aside><style> div {
+        background-color: ghostwhite;
+        }</style>
+    </div>
+</body>
+</html>
