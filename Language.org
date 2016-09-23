@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="description" content="Servers">
+<meta name="keywords" content="Howrse,Languages,Server">
+<meta name="author" content="Howrse Genie">
+<title>Language</title>
+    <link rel="stylesheet" href="STYLE_Decoder.css">
+<body>
+
+<h1>The Howrse Decoder</h1>
+
+<nav class="navbar">
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Home.html">Home</a>
+    <a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/CHILD_Home.html">About</a>
+<a id="active" href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Language.html">Language</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Learn%20More.html">Learn More</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Accounts.html">Accounts</a>
+<a href="file:///C:/Users/noelle/Downloads/De-Coder%20File/HTML%20Pages/HTML_Contact.html">Contact</a>
+   </nav>
+<br>
+<br>
+<br>
+<div><h3>Language Based Issues</h3>
+<p>The server that you are on now is based in English speaking countries. <b>If you are not native to the English language, feel free to switch servers by clicking on one of the flags below.</b></p>
+    <img src="C:/Users/noelle/Downloads/De-Coder File/CSS Images/FLAG_Mexico.jpg" alt="Spanish" draggable="false" style="width:100px;height:60px;">
+    <img src="C:/Users/noelle/Downloads/De-Coder File/CSS Images/FLAG_Germany.jpg" alt="German" draggable="false" style="width:100px;height:60px;">
+    <img src="C:/Users/noelle/Downloads/De-Coder File/CSS Images/FLAG_France.jpg" alt="French" draggable="false" style="width:100px;height:60px;">
+    <style> div {
+        background-color: ghostwhite;
+        }</style>
+    </div>
+    </body>
+</html>
